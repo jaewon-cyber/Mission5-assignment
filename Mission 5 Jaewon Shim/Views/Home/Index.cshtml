@@ -1,0 +1,36 @@
+﻿@{
+    ViewData["Title"] = "My Hobby";
+}
+
+<div class="text-center">
+    <h1 class="display-4">My Hobby: Web Development & Photography</h1>
+    <p class="lead">Building the digital world and capturing the real one.</p>
+</div>
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-6">
+            <h3>About My Hobby</h3>
+            <p>
+                I have a passion for creating web applications using ASP.NET Core. 
+                It allows me to bring ideas to life and solve real-world problems.
+            </p>
+            <p>
+                When I am not coding, I enjoy taking photos of landscapes. 
+                Photography helps me appreciate the beauty of nature.
+            </p>
+            
+            <div class="mt-4">
+                <a class="btn btn-primary" asp-controller="Home" asp-action="Calculator">
+                    Check Tutoring Rates
+                </a>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <img src="~/img/camera.jpeg" class="img-fluid rounded mb-3" alt="Coding Setup" />
+            <br />
+            <img src="~/img/food.jpeg" class="img-fluid rounded" alt="Landscape Photo" />
+        </div>
+    </div>
+</div>
