@@ -1,0 +1,33 @@
+@{
+    ViewData["Title"] = "Tutoring Calculator";
+}
+
+<h2>Tutoring Calculator</h2>
+<p>Calculate the estimated cost for my tutoring services.</p>
+
+<div class="row mt-4">
+    <div class="col-md-5">
+        <form>
+            <div class="mb-3">
+                <label class="form-label">Number of Hours:</label>
+                <input type="number" class="form-control" id="hours" min="1" placeholder="Enter hours needed">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Hourly Rate ($):</label>
+                <input type="text" class="form-control" id="rate" value="30.00" readonly>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label font-weight-bold">Total Cost ($):</label>
+                <input type="text" class="form-control" id="total" readonly>
+            </div>
+
+            <button type="button" id="btnCalculate" class="btn btn-success">Calculate Total</button>
+            
+            <a asp-controller="Home" asp-action="Index" class="btn btn-secondary ms-2">Back to Home</a>
+        </form>
+    </div>
+</div>
+
+<script src="~/js/site.js"></script>
